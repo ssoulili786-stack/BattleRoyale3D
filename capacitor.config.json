@@ -1,9 +1,5 @@
-
 {
-  "appId": "com.battleroyale.game",
+  "appId": "com.battleroyale3d.game",
   "appName": "Battle Royale 3D",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
+  "webDir": "."
 }
