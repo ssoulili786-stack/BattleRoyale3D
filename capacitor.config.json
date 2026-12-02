@@ -1,5 +1,5 @@
 {
   "appId": "com.battleroyale3d.game",
   "appName": "Battle Royale 3D",
-  "webDir": "."
+  "webDir": "www"
 }
