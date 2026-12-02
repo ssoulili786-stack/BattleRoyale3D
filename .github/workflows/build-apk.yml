@@ -31,6 +31,9 @@ jobs:
       - name: Instalar dependências
         run: npm install
 
+      - name: Criar arquivos web
+        run: npm run build
+
       - name: Preparar jogo
         run: |
           if [ ! -d android ]; then
